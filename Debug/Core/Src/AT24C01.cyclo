@@ -1,0 +1,8 @@
+../Core/Src/AT24C01.c:12:9:MemoryReadByte	1
+../Core/Src/AT24C01.c:20:6:MemoryWriteByte	1
+../Core/Src/AT24C01.c:27:6:MemoryWriteBytes	2
+../Core/Src/AT24C01.c:37:6:MemoryReadBytes	1
+../Core/Src/AT24C01.c:43:6:MemoryWriteFloat	2
+../Core/Src/AT24C01.c:53:7:MemoryReadFloat	1
+../Core/Src/AT24C01.c:60:6:Memory_WriteStruct	2
+../Core/Src/AT24C01.c:72:6:Memory_ReadStruct	1
